@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Worthing, West Sussex</title>
+    <meta
+      name="description"
+      content="A bare-bones website for Worthing, West Sussex, with a simple overview of the seaside town."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./weather.js" defer></script>
+  </head>
+  <body>
+    <div class="weather-bar">
+      <div class="wrap weather-bar-inner">
+        <p class="weather-label">Worthing weather</p>
+        <p id="weather-status" class="weather-status" aria-live="polite">
+          Loading current conditions...
+        </p>
+        <a
+          class="weather-source"
+          href="https://open-meteo.com/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Data: Open-Meteo
+        </a>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="wrap">
+        <p class="eyebrow">South Coast England</p>
+        <div class="topbar">
+          <h1>Worthing, West Sussex</h1>
+          <nav aria-label="Primary">
+            <a href="#about">About</a>
+            <a href="#highlights">Highlights</a>
+            <a href="#visit">Visit</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="kicker">Bare-bones local guide</p>
+            <h2>A relaxed seaside town with beach walks, open sky, and the Downs nearby.</h2>
+            <p class="lead">
+              Worthing sits on the coast of West Sussex, with a long promenade,
+              a well-known pier, and easy access to the South Downs.
+            </p>
+            <a class="button" href="#highlights">See the highlights</a>
+          </div>
+          <aside class="hero-side">
+            <div class="scene-card" aria-hidden="true">
+              <div class="scene-sun"></div>
+              <div class="scene-cloud cloud-one"></div>
+              <div class="scene-cloud cloud-two"></div>
+              <div class="scene-downs"></div>
+              <div class="scene-sea"></div>
+              <div class="scene-pier">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="scene-foam"></div>
+              <p class="scene-caption">Seafront light, pier silhouette, Downs in the distance.</p>
+            </div>
+            <div class="fact-panel" aria-label="Quick facts">
+              <p>West Sussex</p>
+              <p>South coast</p>
+              <p>Seafront promenade</p>
+              <p>Worthing Pier</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="wrap two-column">
+          <div>
+            <p class="section-label">About</p>
+            <h3>Simple, coastal, and easy to explore</h3>
+          </div>
+          <div>
+            <p>
+              Worthing is one of those towns that works best at walking pace.
+              The beach and promenade shape the centre, while shops, cafes, and
+              public spaces sit a short distance inland.
+            </p>
+            <p>
+              It makes a good base for a quiet weekend, a sea-air day trip, or
+              a stop between bigger Sussex destinations.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section scenes-section">
+        <div class="wrap">
+          <p class="section-label">Scenes</p>
+          <div class="postcard-grid">
+            <article class="postcard scene-pier-card">
+              <div class="postcard-art">
+                <div class="postcard-sun"></div>
+                <div class="postcard-water"></div>
+                <div class="postcard-pier"></div>
+              </div>
+              <p class="postcard-label">Pier</p>
+              <h3>Classic seafront frame</h3>
+            </article>
+            <article class="postcard scene-shore-card">
+              <div class="postcard-art">
+                <div class="shore-stripe shore-sky"></div>
+                <div class="shore-stripe shore-sea"></div>
+                <div class="shore-stripe shore-beach"></div>
+                <div class="shore-umbrella"></div>
+              </div>
+              <p class="postcard-label">Beach</p>
+              <h3>Open promenade and bright horizon</h3>
+            </article>
+            <article class="postcard scene-downs-card">
+              <div class="postcard-art">
+                <div class="downs-sky"></div>
+                <div class="downs-hill hill-back"></div>
+                <div class="downs-hill hill-front"></div>
+                <div class="downs-path"></div>
+              </div>
+              <p class="postcard-label">Downs</p>
+              <h3>Coast to countryside in one day</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="highlights" class="section alt">
+        <div class="wrap">
+          <p class="section-label">Highlights</p>
+          <div class="card-grid">
+            <article class="card">
+              <h3>Worthing Pier</h3>
+              <p>
+                A classic seafront landmark and an easy starting point for a
+                walk along the water.
+              </p>
+            </article>
+            <article class="card">
+              <h3>The Promenade</h3>
+              <p>
+                Wide views, fresh air, and a straightforward route for walking,
+                cycling, or sitting by the beach.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Town Centre</h3>
+              <p>
+                A compact centre with everyday shops, independent spots, and a
+                calm pace compared with larger coastal cities.
+              </p>
+            </article>
+            <article class="card">
+              <h3>South Downs Access</h3>
+              <p>
+                The countryside is close, so coast-and-hills days are easy to
+                plan from one base.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="visit" class="section">
+        <div class="wrap two-column">
+          <div>
+            <p class="section-label">Visit</p>
+            <h3>What a quick day in Worthing can look like</h3>
+          </div>
+          <div>
+            <ol class="visit-list">
+              <li>Start with coffee near the centre or seafront.</li>
+              <li>Walk the promenade and head out toward the pier.</li>
+              <li>Spend the afternoon in town or plan a short Downs detour.</li>
+              <li>Finish with sunset light over the beach.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-row">
+        <p>Worthing, West Sussex</p>
+        <p>Bare-bones first pass. Easy to expand later.</p>
+      </div>
+    </footer>
+  </body>
+</html>
